@@ -204,6 +204,10 @@
             📍 Αθήνα, Ελλάδα
         </p>
     </section>
+    ASA2026/
+├── index.html
+├── logo.png
+└── acropolis.jpg
 
     <footer>
         © 2026 Αθλητικός Σύλλογος Αθηνών (Α.Σ.Α.)
